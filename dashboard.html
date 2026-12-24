@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Successful</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="badge-success">You are successfully registered</div>
+      <p>Your unique affiliate link:</p>
+      <input id="shareLink" type="text" readonly />
+
+      <label for="sharePost">Copy &amp; share this post:</label>
+      <textarea id="sharePost" rows="4" readonly></textarea>
+
+      <button type="button" id="copyBtn" class="btn btn-primary btn-block">Copy Post</button>
+      <a id="waLink" target="_blank" rel="noopener" class="btn btn-wa btn-block">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.1-1.8 1.2-.5.1-1 .2-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.8.8 1.9.1.2.1.3 0 .5-.1.2-.2.3-.3.5l-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.8.8 2.1 1 .3.2.5.2.6.4.1.2.1.9-.2 1.5z"/>
+        </svg>
+        Share on WhatsApp
+      </a>
+    </section>
+  </main>
+  <footer class="footer">
+    <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refund">Refunds</a>
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register — Pay Rs. 10</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Register Now</h1>
+      <form id="payForm">
+        <label for="phone">Mobile Number</label>
+        <div class="phone-wrap">
+          <span class="prefix">+91</span>
+          <input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" pattern="[6-9][0-9]{9}" placeholder="9876543210" required />
+        </div>
+
+        <label for="ref_code">Reference Code</label>
+        <input id="ref_code" name="ref_code" type="text" readonly />
+
+        <div id="errorMsg" class="error"></div>
+        <button type="submit" id="payBtn" class="btn btn-primary btn-block">Pay Rs. 10</button>
+      </form>
+    </section>
+  </main>
+  <footer class="footer">
+    <a href="/about">About</a> · <a href="/contact">Contact</a> · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/refund">Refunds</a>
+  </footer>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
